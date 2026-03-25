@@ -1,41 +1,58 @@
 /**
- * Below are the colors that are used in the app. The colors are defined in the light and dark mode.
- * There are many other ways to style your app. For example, [Nativewind](https://www.nativewind.dev/), [Tamagui](https://tamagui.dev/), [unistyles](https://reactnativeunistyles.vercel.app), etc.
+ * Quran App Color Palette & Theme
+ * Calm Sage · Slate Grey · Carbon Black · Mist Grey · Pure White
  */
 
 import { Platform } from 'react-native';
 
-const tintColorLight = '#0a7ea4';
-const tintColorDark = '#fff';
+// Project Color Palette
+export const Palette = {
+  calmSage: '#829B8C',
+  slateGrey: '#47585C',
+  carbonBlack: '#1B2225',
+  mistGrey: '#C0C9CC',
+  pureWhite: '#FFFFFF',
+  // Extended palette
+  sageLight: '#A8BFB0',
+  sageDark: '#5E7A66',
+  greyDark: '#2C3A3E',
+  overlay: 'rgba(27, 34, 37, 0.6)',
+  cardBg: 'rgba(255, 255, 255, 0.08)',
+  cardBgLight: 'rgba(130, 155, 140, 0.12)',
+  success: '#6BBF8A',
+  danger: '#E05C5C',
+};
 
 export const Colors = {
   light: {
-    text: '#11181C',
-    background: '#fff',
-    tint: tintColorLight,
-    icon: '#687076',
-    tabIconDefault: '#687076',
-    tabIconSelected: tintColorLight,
+    text: Palette.carbonBlack,
+    textSecondary: Palette.slateGrey,
+    background: Palette.pureWhite,
+    tint: Palette.calmSage,
+    icon: Palette.slateGrey,
+    tabIconDefault: Palette.mistGrey,
+    tabIconSelected: Palette.calmSage,
+    card: Palette.pureWhite,
+    border: Palette.mistGrey,
   },
   dark: {
-    text: '#ECEDEE',
-    background: '#151718',
-    tint: tintColorDark,
-    icon: '#9BA1A6',
-    tabIconDefault: '#9BA1A6',
-    tabIconSelected: tintColorDark,
+    text: Palette.pureWhite,
+    textSecondary: Palette.mistGrey,
+    background: Palette.carbonBlack,
+    tint: Palette.calmSage,
+    icon: Palette.mistGrey,
+    tabIconDefault: Palette.slateGrey,
+    tabIconSelected: Palette.calmSage,
+    card: Palette.greyDark,
+    border: Palette.slateGrey,
   },
 };
 
 export const Fonts = Platform.select({
   ios: {
-    /** iOS `UIFontDescriptorSystemDesignDefault` */
     sans: 'system-ui',
-    /** iOS `UIFontDescriptorSystemDesignSerif` */
     serif: 'ui-serif',
-    /** iOS `UIFontDescriptorSystemDesignRounded` */
     rounded: 'ui-rounded',
-    /** iOS `UIFontDescriptorSystemDesignMonospaced` */
     mono: 'ui-monospace',
   },
   default: {
